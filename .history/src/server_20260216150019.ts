@@ -1,0 +1,50 @@
+import { createServer, IncomingMessage, ServerResponse } from "http";
+import * as model from "./models/pokemonModelMongoDb.js";
+
+const port: number = 1339;
+let initialized = model.initialize();
+
+async function handleAddPokemon(name: string, type: string): Promise<string> {
+  try {
+    const result: model.Pokemon = await model.addPokemon(name, type);
+    return `Added Pokemon: ${name} (${type}).\n`;
+  } catch (error: unknown) {
+    return `Failed to add Pokemon with name ${name} (${type}).`;
+  }
+}
+
+async function handleFindPokemon(name: string): Promise<string> {
+  try {
+    const result: model.Pokemon = await model.getSinglePokemon(name);
+    return `Found Pokemon with name ${name}.\n`;
+  } catch (error: unknown) {
+    return `Failed to find Pokemon with name ${name}.\n`;
+  }
+}
+
+createServer(async function (
+  request: IncomingMessage,
+  response: ServerResponse,
+): Promise<void> {
+  await initialized;
+  response.writeHead(200, { "Content-Type": "text/plain" });
+  response.write("\nAdding Pokemons 🐉");
+  response.write(await handleAddPokemon("Squirtle", "Water"));
+  response.write(await handleAddPokemon("Bulbasaur", "Grass"));
+  response.write(await handleAddPokemon("Charmander", "Fire"));
+  response.write(await handleAddPokemon("Pikachu", "Electric"));
+  response.write(await handleAddPokemon("Mewtwo", "Psychic"));
+
+  response.write("\nChecking for valid Pokemons 🐉");
+  response.write(await handleFindPokemon("Squirtle"));
+  response.write(await handleFindPokemon("Pikachu"));
+  response.write(await handleFindPokemon("Mewtwo"));
+
+  response.write(await handleFindPokemon("Lucario"));
+  response.write(await handleFindPokemon("Sylveon"));
+  response.write(await handleFindPokemon("Charizard"));
+
+  response.end("Hello World LeaMaudeM.");
+}).listen(port, () => {
+  console.log(`Server running at http://localhost:${port}/`);
+});

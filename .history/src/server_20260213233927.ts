@@ -1,0 +1,20 @@
+import { createServer, IncomingMessage, ServerResponse } from "http";
+import * as model from "./models/pokemonModelMongoDb.js";
+
+const port: number = 1339;
+let initialized = model.initialize();
+
+async function handleAddPokemon(name: string, type): Promise<string> {
+  const result = (model.Pokemon = await model.addPokemon());
+}
+
+createServer(async function (
+  request: IncomingMessage,
+  response: ServerResponse,
+): Promise<void> {
+  await initialized;
+  response.writeHead(200, { "Content-Type": "text/plain" });
+  response.end("Hello World LeaMaudeM.");
+}).listen(port, () => {
+  console.log(`Server running at http://localhost:${port}/`);
+});

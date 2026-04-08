@@ -1,0 +1,12 @@
+import express from "express";
+import type { Request, Response } from "express";
+const router = express.Router();
+const routeRoot = "/";
+
+router.get("/add", addPokemon);
+function addPokemon(request: Request, response: Response): void {
+  const name = request.query.name;
+  const type = request.query.type;
+}
+
+export { router, routeRoot };

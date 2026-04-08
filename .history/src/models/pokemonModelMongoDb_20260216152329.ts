@@ -1,0 +1,117 @@
+import { MongoError, Db, MongoClient, Collection } from "mongodb";
+import type { Document } from "mongodb";
+import { isValid2 } from "./validateUtils.js";
+import { InvalidInputError } from "./InvalidInputError.js";
+import { DataBaseError } from "./DatabaseError.js";
+
+const dbName: string = "pokemon_db";
+let client: MongoClient;
+let pokemonsCollection: Collection<Document> | undefined;
+
+interface Pokemon {
+  name: string;
+  type: string;
+}
+
+/**
+ * Connects up to the online MongoDb database with the name stored in dbName.
+ */
+async function initialize(): Promise<void> {
+  try {
+    const url = `${process.env.URL_PRE}${process.env.MONGODB_PWD}${process.env.URL_POST}`;
+    client = new MongoClient(url);
+    await client.connect();
+    console.log("Connected to MongoDb.");
+
+    let collectionCursor = db.listCollections({ name: "pokemons" });
+    let collectionArray = await collectionCursor.toArray();
+    if (collectionArray.length == 0) {
+      // collation specifying case-insensitive collection
+      const collation = { locale: "en", strength: 1 };
+      // No match was found, so create new collection
+      await db.createCollection("pokemons", { collation: collation });
+    }
+    pokemonsCollection = db.collection<Pokemon>("pokemons"); // convenient access to collection
+  } catch (err) {
+    if (err instanceof MongoError) {
+      console.error("MongoDB connection failed:", err.message);
+    } else {
+      console.error("Unexpected error:", err);
+    }
+  }
+}
+
+/**
+ * Adds a Pokemon with the provided name and type.
+ * @param name
+ * @param type
+ */
+async function addPokemon(name: string, type: string): Promise<Pokemon> {
+  if (!isValid2(name, type)) {
+    const message: string = `Invalid input -> name: ${name} and/or type: ${type}.`;
+    console.log(message);
+    throw new InvalidInputError(message);
+  }
+  if (!pokemonsCollection) {
+    throw new DataBaseError(
+      "Error in adding new Pokemon: Collection not initialized yet.",
+    );
+  }
+  try {
+    const newPokemon: Pokemon = { name: name, type: type };
+    let result = await pokemonsCollection.insertOne(newPokemon);
+    console.log("ID of new inserted Pokemon: " + result.insertedId);
+    return newPokemon;
+  } catch (error: unknown) {
+    if (error instanceof MongoError) {
+      console.log(error.message);
+      throw new DataBaseError(error.message);
+    } else if (error instanceof Error) {
+      const message2 =
+        "Unexpected error occurred while trying to add a new Pokemon: " +
+        error.message;
+      console.log(message2);
+      throw new DataBaseError(message2);
+    } else {
+      const message3 = "Unknown issue caught while trying to add new Pokemon.";
+      console.error(message3);
+      throw new DataBaseError(message3);
+    }
+  }
+}
+
+async function getSinglePokemon(name: string): Promise<Pokemon> {
+  if (!pokemonsCollection) {
+    throw new DataBaseError(
+      "Error in adding new Pokemon: Collection not initialized yet.",
+    );
+  }
+
+  try {
+    const result = await pokemonsCollection.findOne<Pokemon>({ name: name });
+
+    if (!result) {
+      throw new DataBaseError("No match was found, result is null.");
+    }
+
+    return result;
+  } catch (error: unknown) {
+    if (error instanceof MongoError) {
+      console.log(error.message);
+      throw new DataBaseError(error.message);
+    } else if (error instanceof Error) {
+      const message2 =
+        "Unexpected error occurred while trying to find Pokemon: " +
+        error.message;
+      console.log(message2);
+      throw new DataBaseError(message2);
+    } else {
+      const message3 = "Unknown issue caught while trying to find Pokemon.";
+      console.error(message3);
+      throw new DataBaseError(message3);
+    }
+  }
+}
+
+export { initialize, addPokemon, getSinglePokemon };
+export type { Pokemon };

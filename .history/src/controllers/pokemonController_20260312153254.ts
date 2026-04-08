@@ -1,0 +1,15 @@
+import express from "express";
+import type { Request, Response } from "express";
+import * as model from "../models/pokemonModelMongoDb";
+const router = express.Router();
+const routeRoot = "/";
+
+router.get("/add", addPokemon);
+async function addPokemon(request: Request, response: Response): void {
+  const name: string = request.body.name;
+  const type: string = request.query.type;
+
+  await model.addPokemon(name, type);
+}
+
+export { router, routeRoot };

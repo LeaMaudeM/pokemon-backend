@@ -1,0 +1,34 @@
+import { MongoError, Db, MongoClient, Collection } from "mongodb";
+import type { Document } from "mongodb";
+import { isValid2 } from "./validateUtils.js";
+
+const dbName: string = "pokemon_db";
+let client: MongoClient;
+let pokemonsCollection: Collection<Document> | undefined;
+
+/**
+ * Connects up to the online MongoDb database with the name stored in dbName.
+ */
+async function initialize(): Promise<void> {
+  try {
+    const url = `${process.env.URL_PRE}${process.env.MONGODB_PWD}${process.env.URL_POST}`;
+    client = new MongoClient(url);
+    await client.connect();
+    console.log("Connected to MongoDb.");
+    const db: Db = client.db(dbName);
+    pokemonsCollection = db.collection("pokemons");
+  } catch (err) {
+    if (err instanceof MongoError) {
+      console.error("MongoDB connection failed:", err.message);
+    } else {
+      console.error("Unexpected error:", err);
+    }
+  }
+}
+
+async function addPokemon(name: string, type: string): Promise<Pokemon> {
+  if (isValid2) {
+  }
+}
+
+export { initialize };
