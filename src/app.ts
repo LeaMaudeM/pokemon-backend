@@ -1,11 +1,11 @@
 import express from "express";
 import expressListEndpoints from "express-list-endpoints";
 import expressListRoutes from "express-list-routes";
-import pinohttp from "pino-http";
+import { pinoHttp } from "pino-http";
 import logger from "./logger.js";
 
 const app = express();
-const httpLogger = pinohttp({
+const httpLogger = pinoHttp({
   logger: logger,
 });
 app.use(httpLogger);
