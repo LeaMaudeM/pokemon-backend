@@ -37,25 +37,18 @@ async function addPokemon(request: Request, response: Response): Promise<void> {
 }
 
 router.get("/getSingle/:name", getSinglePokemon);
-async function getSinglePokemon(
-  request: Request,
-  response: Response,
-): Promise<void> {
+async function getSinglePokemon(request: Request, response: Response) {
   try {
     const name: string = request.params.name as string;
     const pokemon: model.Pokemon = await model.getSinglePokemon(name);
 
     if (!name) {
       response.status(400);
-      response.send(`Pokemon has an undefined name.`);
-      return;
+      response.send(null);
     }
 
     response.status(200);
-    response.send(
-      `Pokemon with name ${pokemon.name} was successfully retrieved from the database.`,
-    );
-    return;
+    response.send(pokemon);
   } catch (error: unknown) {
     if (error instanceof DataBaseError) {
       const message =

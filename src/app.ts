@@ -3,6 +3,8 @@ import expressListEndpoints from "express-list-endpoints";
 import expressListRoutes from "express-list-routes";
 import { pinoHttp } from "pino-http";
 import logger from "./logger.js";
+import bodyParser from "body-parser";
+import cors from "cors";
 
 const app = express();
 const httpLogger = pinoHttp({
@@ -16,7 +18,10 @@ const controllers: string[] = [
   "errorController.js",
 ];
 
+app.use(cors());
 app.use(express.json());
+app.use(bodyParser.urlencoded({ extended: false }));
+app.use(bodyParser.json());
 
 async function registerControllers() {
   for (const controllerName of controllers) {
