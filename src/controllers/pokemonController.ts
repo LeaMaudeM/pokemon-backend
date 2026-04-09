@@ -36,8 +36,8 @@ async function addPokemon(request: Request, response: Response): Promise<void> {
   }
 }
 
-router.get("/getSingle/:name", getSinglePokemon);
-async function getSinglePokemon(request: Request, response: Response) {
+router.get("/single/:name", getSingle);
+async function getSingle(request: Request, response: Response) {
   try {
     const name: string = request.params.name as string;
     const pokemon: model.Pokemon = await model.getSinglePokemon(name);
@@ -62,6 +62,41 @@ async function getSinglePokemon(request: Request, response: Response) {
       console.warn(message2);
       response.status(400);
       throw new InvalidInputError(message2);
+    } else {
+      console.error(
+        "An unexpected error occurred while trying to retrieve a single Pokemon.",
+      );
+      response.status(500);
+      throw new DataBaseError(
+        "An unexpected error occurred while trying to retrieve a single Pokemon.",
+      );
+    }
+  }
+}
+
+router.get("/all", getAll);
+async function getAll(request: Request, response: Response) {
+  try {
+    const pokemons: model.Pokemon[] = await model.getAllPokemons();
+
+    response.status(200);
+    response.send(pokemons);
+  } catch (error: unknown) {
+    if (error instanceof DataBaseError) {
+      const message =
+        `Unexpected error occurred while trying to retrieve all Pokemons: ` +
+        error.message;
+      console.error(message);
+      response.status(500);
+      throw new DataBaseError(message);
+    } else {
+      console.error(
+        "An unexpected error occurred while trying to retrieve all Pokemons.",
+      );
+      response.status(500);
+      throw new DataBaseError(
+        "An unexpected error occurred while trying to retrieve all Pokemons.",
+      );
     }
   }
 }
