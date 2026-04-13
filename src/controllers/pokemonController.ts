@@ -101,4 +101,54 @@ async function getAll(request: Request, response: Response) {
   }
 }
 
+router.put("/", updateSingle);
+async function updateSingle(
+  request: Request,
+  response: Response,
+): Promise<void> {
+  try {
+    const oldName: string = request.body.oldName as string;
+    const newName: string = request.body.newName as string;
+    const oldType: string = request.body.oldType as string;
+    const newType: string = request.body.newType as string;
+
+    await model.updateSinglePokemon(oldName, newName, oldType, newType);
+
+    console.info(
+      `(PUT /userExperiences/:id) --> Successfully updated user experience with intial ID: ${oldName}, with new ID: ${newName}.`,
+    );
+    response.status(200);
+    response.type("text/plain");
+    response.send(
+      `User experience with intial ID: ${oldName} was successfully updated from the database with new ID: ${newName}!`,
+    );
+  } catch (error: unknown) {
+    if (error instanceof DataBaseError) {
+      console.error(
+        `(PUT /userExperiences/:id) --> Database error: ${error.message}.`,
+      );
+      response.status(500);
+      response.send(
+        `Unexpected error occurred while trying to update user experience (ID: ${request.params.id}): ${error.message}`,
+      );
+    } else if (error instanceof InvalidInputError) {
+      console.warn(
+        `(PUT /userExperiences/:id) --> Invalid input(s) for ID ${request.params.id}: ${error.message}.`,
+      );
+      response.status(400);
+      response.send(
+        "Input(s) provided for user experience information are invalid.",
+      );
+    } else {
+      console.error(
+        `(PUT /userExperiences/:id) --> Unexpected error for ID ${request.params.id}: ${error}.`,
+      );
+      response.status(500);
+      response.send(
+        "Unexpected error occurred while trying to update user experience.",
+      );
+    }
+  }
+}
+
 export { router, routeRoot };

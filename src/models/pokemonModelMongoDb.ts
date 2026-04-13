@@ -162,6 +162,49 @@ async function getAllPokemons(): Promise<Pokemon[]> {
   }
 }
 
+async function updateSinglePokemon(
+  old_name: string,
+  new_name: string,
+  old_type: string,
+  new_type: string,
+): Promise<Pokemon> {
+  if (!pokemonsCollection) {
+    throw new DataBaseError(
+      "Error in updating user experience; collection not initialized yet.",
+    );
+  }
+
+  try {
+    const result = await pokemonsCollection.updateOne(
+      { name: old_name, type: old_type },
+      { $set: { name: new_name, type: new_type } },
+    );
+    if (result.matchedCount === 0) {
+      throw new InvalidInputError(
+        "No match found for the given old_name and old_type, update failed.",
+      );
+    }
+    console.log("Update operation successful.");
+    return await getSinglePokemon(new_name);
+  } catch (error) {
+    if (error instanceof MongoError) {
+      console.log(error.message);
+      throw new DataBaseError(error.message);
+    } else if (error instanceof Error) {
+      const message =
+        "Unexpected error occurred while trying to update user experience: " +
+        error.message;
+      console.log(message);
+      throw new DataBaseError(message);
+    } else {
+      const message =
+        "Unknown issue caught while trying to update user experience.";
+      console.error(message);
+      throw new DataBaseError(message);
+    }
+  }
+}
+
 function getCollection(): Collection<Pokemon> {
   if (!pokemonsCollection) {
     throw new DataBaseError(
@@ -176,6 +219,7 @@ export {
   addPokemon,
   getSinglePokemon,
   getAllPokemons,
+  updateSinglePokemon,
   getCollection,
   close,
 };
