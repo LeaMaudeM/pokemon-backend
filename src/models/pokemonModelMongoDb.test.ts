@@ -5,12 +5,42 @@ import logger from "../logger.js";
 let mongod: MongoMemoryServer;
 
 const pokemonData: model.Pokemon[] = [
-  { name: "Bulbasaur", type: "Grass" },
-  { name: "Charmander", type: "Fire" },
-  { name: "Squirtle", type: "Water" },
-  { name: "Pikachu", type: "Electric" },
-  { name: "Pidgeotto", type: "Psychic" },
-  { name: "Koffing", type: "Normal" },
+  {
+    name: "Bulbasaur",
+    type: "Grass",
+    imageUrl:
+      "https://img.pokemondb.net/sprites/home/normal/2x/avif/bulbasaur.avif",
+  },
+  {
+    name: "Charmander",
+    type: "Fire",
+    imageUrl:
+      "https://img.pokemondb.net/sprites/home/normal/2x/avif/charmander.avif",
+  },
+  {
+    name: "Squirtle",
+    type: "Water",
+    imageUrl:
+      "http://img.pokemondb.net/sprites/home/normal/2x/avif/squirtle.avif",
+  },
+  {
+    name: "Pikachu",
+    type: "Electric",
+    imageUrl:
+      "https://img.pokemondb.net/sprites/home/normal/2x/avif/pikachu.avif",
+  },
+  {
+    name: "Pidgeotto",
+    type: "Psychic",
+    imageUrl:
+      "https://img.pokemondb.net/sprites/home/normal/2x/avif/pidgeotto.avif",
+  },
+  {
+    name: "Koffing",
+    type: "Normal",
+    imageUrl:
+      "https://img.pokemondb.net/sprites/home/normal/2x/avif/koffing.avif",
+  },
 ];
 
 beforeAll(async () => {
