@@ -10,6 +10,7 @@ let pokemonsCollection: Collection<Pokemon> | undefined;
 interface Pokemon {
   name: string;
   type: string;
+  imageUrl: string;
 }
 
 /**
@@ -65,8 +66,13 @@ async function close() {
  * Adds a Pokemon with the provided name and type.
  * @param name
  * @param type
+ * @param imageUrl
  */
-async function addPokemon(name: string, type: string): Promise<Pokemon> {
+async function addPokemon(
+  name: string,
+  type: string,
+  imageUrl?: string,
+): Promise<Pokemon> {
   if (!isValid2(name, type)) {
     const message: string = `Invalid input -> name: ${name} and/or type: ${type}.`;
     logger.error(message);
@@ -78,7 +84,11 @@ async function addPokemon(name: string, type: string): Promise<Pokemon> {
     );
   }
   try {
-    const newPokemon: Pokemon = { name: name, type: type };
+    const newPokemon: Pokemon = {
+      name: name,
+      type: type,
+      imageUrl: imageUrl ?? "",
+    };
     let result = await pokemonsCollection.insertOne(newPokemon);
     logger.info("ID of new inserted Pokemon: " + result.insertedId);
     return newPokemon;

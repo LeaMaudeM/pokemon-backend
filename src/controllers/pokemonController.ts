@@ -13,7 +13,8 @@ async function addPokemon(request: Request, response: Response): Promise<void> {
   try {
     const name: string = request.body.name;
     const type: string = request.body.type;
-    await model.addPokemon(name, type);
+    const imageUrl: string = request.body.imageUrl;
+    await model.addPokemon(name, type, imageUrl);
 
     response.status(200);
     response.send(
