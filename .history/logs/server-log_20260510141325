@@ -1,0 +1,189 @@
+{
+    "level": 30,
+    "time": 1778436606043,
+    "pid": 30024,
+    "hostname": "Niconiz"
+}
+{
+    "level": 20,
+    "time": 1778436606045,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "msg": "Currently debugging..."
+}
+{
+    "level": 30,
+    "time": 1778436606875,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "msg": "Connected to MongoDb."
+}
+{
+    "level": 30,
+    "time": 1778436606948,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "msg": "Server running at http://localhost:1339/"
+}
+{
+    "level": 30,
+    "time": 1778436626945,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 1,
+        "method": "GET",
+        "url": "/",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "cache-control": "max-age=0",
+            "sec-ch-ua": "\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"",
+            "sec-ch-ua-mobile": "?0",
+            "sec-ch-ua-platform": "\"Windows\"",
+            "upgrade-insecure-requests": "1",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+            "sec-fetch-site": "none",
+            "sec-fetch-mode": "navigate",
+            "sec-fetch-user": "?1",
+            "sec-fetch-dest": "document",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie": "authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk",
+            "if-none-match": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        },
+        "remoteAddress": "::1",
+        "remotePort": 56426
+    },
+    "res": {
+        "statusCode": 304,
+        "headers": {
+            "x-powered-by": "Express",
+            "access-control-allow-origin": "*",
+            "set-cookie": [
+                "name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:11:26 GMT; HttpOnly",
+                "username=username; Path=/; Expires=Sun, 10 May 2026 18:12:26 GMT"
+            ],
+            "etag": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        }
+    },
+    "responseTime": 6,
+    "msg": "request completed"
+}
+{
+    "level": 30,
+    "time": 1778436626977,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 2,
+        "method": "GET",
+        "url": "/.well-known/appspecific/com.chrome.devtools.json",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "sec-fetch-site": "same-origin",
+            "sec-fetch-mode": "no-cors",
+            "sec-fetch-dest": "empty",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie": "username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"
+        },
+        "remoteAddress": "::1",
+        "remotePort": 56426
+    },
+    "res": {
+        "statusCode": 404,
+        "headers": {
+            "x-powered-by": "Express",
+            "access-control-allow-origin": "*",
+            "content-type": "text/html; charset=utf-8",
+            "content-length": "38",
+            "etag": "W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""
+        }
+    },
+    "responseTime": 1,
+    "msg": "request completed"
+}
+{
+    "level": 30,
+    "time": 1778436668376,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 3,
+        "method": "GET",
+        "url": "/",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "cache-control": "max-age=0",
+            "sec-ch-ua": "\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"",
+            "sec-ch-ua-mobile": "?0",
+            "sec-ch-ua-platform": "\"Windows\"",
+            "upgrade-insecure-requests": "1",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+            "sec-fetch-site": "none",
+            "sec-fetch-mode": "navigate",
+            "sec-fetch-user": "?1",
+            "sec-fetch-dest": "document",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie": "authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username",
+            "if-none-match": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        },
+        "remoteAddress": "::1",
+        "remotePort": 62315
+    },
+    "res": {
+        "statusCode": 304,
+        "headers": {
+            "x-powered-by": "Express",
+            "access-control-allow-origin": "*",
+            "set-cookie": [
+                "name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:12:08 GMT; HttpOnly",
+                "username=username; Path=/; Expires=Sun, 10 May 2026 18:13:08 GMT"
+            ],
+            "etag": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        }
+    },
+    "responseTime": 2,
+    "msg": "request completed"
+}
+{
+    "level": 30,
+    "time": 1778436668404,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 4,
+        "method": "GET",
+        "url": "/.well-known/appspecific/com.chrome.devtools.json",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "sec-fetch-site": "same-origin",
+            "sec-fetch-mode": "no-cors",
+            "sec-fetch-dest": "empty",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie":"username=LeaMaudeM; 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        name=Lea; username=username"},"remoteAddress":": : 1","remotePort":62315},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""
+        }
+    },
+    "responseTime": 0,
+    "msg": "request completed"
+}

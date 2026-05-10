@@ -1,0 +1,234 @@
+{
+    "level": 30,
+    "time": 1778436606043,
+    "pid": 30024,
+    "hostname": "Niconiz"
+}
+{
+    "level": 20,
+    "time": 1778436606045,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "msg": "Currently debugging..."
+}
+{
+    "level": 30,
+    "time": 1778436606875,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "msg": "Connected to MongoDb."
+}
+{
+    "level": 30,
+    "time": 1778436606948,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "msg": "Server running at http://localhost:1339/"
+}
+{
+    "level": 30,
+    "time": 1778436626945,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 1,
+        "method": "GET",
+        "url": "/",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "cache-control": "max-age=0",
+            "sec-ch-ua": "\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"",
+            "sec-ch-ua-mobile": "?0",
+            "sec-ch-ua-platform": "\"Windows\"",
+            "upgrade-insecure-requests": "1",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+            "sec-fetch-site": "none",
+            "sec-fetch-mode": "navigate",
+            "sec-fetch-user": "?1",
+            "sec-fetch-dest": "document",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie": "authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk",
+            "if-none-match": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        },
+        "remoteAddress": "::1",
+        "remotePort": 56426
+    },
+    "res": {
+        "statusCode": 304,
+        "headers": {
+            "x-powered-by": "Express",
+            "access-control-allow-origin": "*",
+            "set-cookie": [
+                "name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:11:26 GMT; HttpOnly",
+                "username=username; Path=/; Expires=Sun, 10 May 2026 18:12:26 GMT"
+            ],
+            "etag": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        }
+    },
+    "responseTime": 6,
+    "msg": "request completed"
+}
+{
+    "level": 30,
+    "time": 1778436626977,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 2,
+        "method": "GET",
+        "url": "/.well-known/appspecific/com.chrome.devtools.json",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "sec-fetch-site": "same-origin",
+            "sec-fetch-mode": "no-cors",
+            "sec-fetch-dest": "empty",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie": "username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"
+        },
+        "remoteAddress": "::1",
+        "remotePort": 56426
+    },
+    "res": {
+        "statusCode": 404,
+        "headers": {
+            "x-powered-by": "Express",
+            "access-control-allow-origin": "*",
+            "content-type": "text/html; charset=utf-8",
+            "content-length": "38",
+            "etag": "W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""
+        }
+    },
+    "responseTime": 1,
+    "msg": "request completed"
+}
+{
+    "level": 30,
+    "time": 1778436668376,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 3,
+        "method": "GET",
+        "url": "/",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "cache-control": "max-age=0",
+            "sec-ch-ua": "\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"",
+            "sec-ch-ua-mobile": "?0",
+            "sec-ch-ua-platform": "\"Windows\"",
+            "upgrade-insecure-requests": "1",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+            "sec-fetch-site": "none",
+            "sec-fetch-mode": "navigate",
+            "sec-fetch-user": "?1",
+            "sec-fetch-dest": "document",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie": "authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username",
+            "if-none-match": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        },
+        "remoteAddress": "::1",
+        "remotePort": 62315
+    },
+    "res": {
+        "statusCode": 304,
+        "headers": {
+            "x-powered-by": "Express",
+            "access-control-allow-origin": "*",
+            "set-cookie": [
+                "name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:12:08 GMT; HttpOnly",
+                "username=username; Path=/; Expires=Sun, 10 May 2026 18:13:08 GMT"
+            ],
+            "etag": "W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""
+        }
+    },
+    "responseTime": 2,
+    "msg": "request completed"
+}
+{
+    "level": 30,
+    "time": 1778436668404,
+    "pid": 30024,
+    "hostname": "Niconiz",
+    "req": {
+        "id": 4,
+        "method": "GET",
+        "url": "/.well-known/appspecific/com.chrome.devtools.json",
+        "query": {},
+        "params": {},
+        "headers": {
+            "host": "localhost:1339",
+            "connection": "keep-alive",
+            "sec-fetch-site": "same-origin",
+            "sec-fetch-mode": "no-cors",
+            "sec-fetch-dest": "empty",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+            "accept-encoding": "gzip, deflate, br, zstd",
+            "accept-language": "en-US,en;q=0.9",
+            "cookie":"username=LeaMaudeM; 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        name=Lea; username=username"},"remoteAddress":": : 1","remotePort":62315},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""
+        }
+    },
+    "responseTime": 0,
+    "msg": "request completed"
+}{"level":30,"time":1778436969217,"pid":44420,"hostname":"Niconiz"}
+{"level":20,"time":1778436969219,"pid":44420,"hostname":"Niconiz","msg":"Currently debugging..."}
+{"level":30,"time":1778436970035,"pid":44420,"hostname":"Niconiz","msg":"Connected to MongoDb."}
+{"level":30,"time":1778436970111,"pid":44420,"hostname":"Niconiz","msg":"Server running at http://localhost:1339/"}
+{"level":30,"time":1778436974050,"pid":44420,"hostname":"Niconiz","req":{"id":1,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:14 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:14 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":6,"msg":"request completed"}
+{"level":30,"time":1778436974066,"pid":44420,"hostname":"Niconiz","req":{"id":2,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1778436975559,"pid":44420,"hostname":"Niconiz","req":{"id":3,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:15 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:15 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1778436975572,"pid":44420,"hostname":"Niconiz","req":{"id":4,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436975982,"pid":44420,"hostname":"Niconiz","req":{"id":5,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:15 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:15 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436975994,"pid":44420,"hostname":"Niconiz","req":{"id":6,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1778436976206,"pid":44420,"hostname":"Niconiz","req":{"id":7,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:16 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:16 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436976220,"pid":44420,"hostname":"Niconiz","req":{"id":8,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":51446},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1778436987982,"pid":44420,"hostname":"Niconiz","req":{"id":9,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:27 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:27 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1778436987996,"pid":44420,"hostname":"Niconiz","req":{"id":10,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436988644,"pid":44420,"hostname":"Niconiz","req":{"id":11,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:28 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:28 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436988657,"pid":44420,"hostname":"Niconiz","req":{"id":12,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436988914,"pid":44420,"hostname":"Niconiz","req":{"id":13,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:28 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:28 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436988927,"pid":44420,"hostname":"Niconiz","req":{"id":14,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1778436989067,"pid":44420,"hostname":"Niconiz","req":{"id":15,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:17:29 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:18:29 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778436989081,"pid":44420,"hostname":"Niconiz","req":{"id":16,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; name=Lea; username=username"},"remoteAddress":"::1","remotePort":60392},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1778437103720,"pid":19800,"hostname":"Niconiz"}
+{"level":20,"time":1778437103722,"pid":19800,"hostname":"Niconiz","msg":"Currently debugging..."}
+{"level":30,"time":1778437104513,"pid":19800,"hostname":"Niconiz","msg":"Connected to MongoDb."}
+{"level":30,"time":1778437104589,"pid":19800,"hostname":"Niconiz","msg":"Server running at http://localhost:1339/"}
+{"level":30,"time":1778437115355,"pid":19800,"hostname":"Niconiz","req":{"id":1,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; username=username","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":53888},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 18:19:26 GMT; HttpOnly","username=username; Path=/; Expires=Sun, 10 May 2026 18:20:26 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":9088,"msg":"request completed"}
+{"level":30,"time":1778437115372,"pid":19800,"hostname":"Niconiz","req":{"id":2,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; authToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTk3ODM2YmQ5NWQ2ZTRkMDFiMjllMzkiLCJlbWFpbCI6IjI0NzA2NzNAam9obmFiYm90dGNvbGxlZ2UubmV0Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc3ODMyNTk3LCJleHAiOjE3Nzg0MzczOTd9.z9Ek5JZpMR8FEolq-j6LGXWfTLjb3MplJ-xOKJGJyRk; username=username; name=Lea"},"remoteAddress":"::1","remotePort":53888},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":14,"msg":"request completed"}
+{"level":30,"time":1778437126977,"pid":44364,"hostname":"Niconiz"}
+{"level":20,"time":1778437126979,"pid":44364,"hostname":"Niconiz","msg":"Currently debugging..."}
+{"level":30,"time":1778437127742,"pid":44364,"hostname":"Niconiz","msg":"Connected to MongoDb."}
+{"level":30,"time":1778437127820,"pid":44364,"hostname":"Niconiz","msg":"Server running at http://localhost:1339/"}
+{"level":30,"time":1778437155338,"pid":31800,"hostname":"Niconiz"}
+{"level":20,"time":1778437155340,"pid":31800,"hostname":"Niconiz","msg":"Currently debugging..."}
+{"level":30,"time":1778437156068,"pid":31800,"hostname":"Niconiz","msg":"Connected to MongoDb."}
+{"level":30,"time":1778437156140,"pid":31800,"hostname":"Niconiz","msg":"Server running at http://localhost:1339/"}
+{"level":30,"time":1778437197735,"pid":26456,"hostname":"Niconiz"}
+{"level":20,"time":1778437197737,"pid":26456,"hostname":"Niconiz","msg":"Currently debugging..."}
+{"level":30,"time":1778437198549,"pid":26456,"hostname":"Niconiz","msg":"Connected to MongoDb."}
+{"level":30,"time":1778437198623,"pid":26456,"hostname":"Niconiz","msg":"Server running at http://localhost:1339/"}
+{"level":30,"time":1778440300269,"pid":7004,"hostname":"Niconiz"}
+{"level":20,"time":1778440300271,"pid":7004,"hostname":"Niconiz","msg":"Currently debugging..."}
+{"level":30,"time":1778440301076,"pid":7004,"hostname":"Niconiz","msg":"Connected to MongoDb."}
+{"level":30,"time":1778440301151,"pid":7004,"hostname":"Niconiz","msg":"Server running at http://localhost:1339/"}
+{"level":30,"time":1778440306196,"pid":7004,"hostname":"Niconiz","req":{"id":1,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":50510},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 19:12:46 GMT; HttpOnly","username=LeaMaudeM; Path=/; Expires=Sun, 10 May 2026 19:13:46 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":6,"msg":"request completed"}
+{"level":30,"time":1778440309498,"pid":7004,"hostname":"Niconiz","req":{"id":2,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; name=Lea; username=LeaMaudeM"},"remoteAddress":"::1","remotePort":50510},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1778440319313,"pid":7004,"hostname":"Niconiz","req":{"id":3,"method":"GET","url":"/","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","cache-control":"max-age=0","sec-ch-ua":"\"Google Chrome\";v=\"147\", \"Not.A/Brand\";v=\"8\", \"Chromium\";v=\"147\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Windows\"","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","sec-fetch-site":"none","sec-fetch-mode":"navigate","sec-fetch-user":"?1","sec-fetch-dest":"document","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","if-none-match":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""},"remoteAddress":"::1","remotePort":59291},"res":{"statusCode":304,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","set-cookie":["name=Lea; Max-Age=60; Path=/; Expires=Sun, 10 May 2026 19:12:59 GMT; HttpOnly","username=LeaMaudeM; Path=/; Expires=Sun, 10 May 2026 19:13:59 GMT"],"etag":"W/\"1a-/PJGE34MWxJJxLNDJlp6NAZn3C4\""}},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1778440319346,"pid":7004,"hostname":"Niconiz","req":{"id":4,"method":"GET","url":"/.well-known/appspecific/com.chrome.devtools.json","query":{},"params":{},"headers":{"host":"localhost:1339","connection":"keep-alive","sec-fetch-site":"same-origin","sec-fetch-mode":"no-cors","sec-fetch-dest":"empty","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9","cookie":"username=LeaMaudeM; name=Lea; username=LeaMaudeM"},"remoteAddress":"::1","remotePort":59291},"res":{"statusCode":404,"headers":{"x-powered-by":"Express","access-control-allow-origin":"*","content-type":"text/html; charset=utf-8","content-length":"38","etag":"W/\"26-+9x8vk4xqdf/kwn0wgAOtqMhUZw\""}},"responseTime":1,"msg":"request completed"}
