@@ -1,6 +1,6 @@
 # Pokémon Backend
 
-*The backend of a small Pokémon full-stack app.*
+*The backend of a small Pokémon full-stack app. Frontend: [pokemon-frontend](https://github.com/LeaMaudeM/pokemon-frontend)*
 
 ## Project Description
 
@@ -19,7 +19,7 @@ Bad input (an empty name, a name with numbers or symbols, or a type that isn't a
 
 ## Context
 
-This was a solo project for my web programming course at John Abbott College (April–May 2026). I built it step by step through a series of course exercises, then connected it to a frontend to make a full-stack app.
+This was a solo project for my web programming course at John Abbott College (April–May 2026). I built it step by step through a series of course exercises, together with its [frontend](https://github.com/LeaMaudeM/pokemon-frontend), to make a complete full-stack app.
 
 ## Purpose
 
